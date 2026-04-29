@@ -1,0 +1,14 @@
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="32" cy="32" r="29" fill="#02060D"/>
+  <circle cx="32" cy="32" r="26.5" stroke="#00F0FF" stroke-width="2.5"/>
+  <ellipse cx="32" cy="32" rx="23" ry="8" stroke="#7B5CFF" stroke-opacity="0.7" stroke-width="1.6"/>
+  <path d="M32 9L49 16V35C47.1 44.6 40.6 50.8 32 55C23.4 50.8 16.9 44.6 15 35V16L32 9Z" fill="#041427" stroke="#59D7F3" stroke-width="2.6"/>
+  <path d="M32 19L45 45H38L32 32L26 45H19L32 19Z" fill="url(#mark)"/>
+  <path d="M32 39L40 45L32 51L24 45L32 39Z" fill="url(#mark)" opacity="0.95"/>
+  <defs>
+    <linearGradient id="mark" x1="20" y1="48" x2="44" y2="20" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#00F0FF"/>
+      <stop offset="1" stop-color="#D8FBFF"/>
+    </linearGradient>
+  </defs>
+</svg>

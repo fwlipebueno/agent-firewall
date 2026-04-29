@@ -1,0 +1,42 @@
+# Dependencies
+node_modules/
+
+# Build output and local caches
+dist/
+.vite/
+.tsbuild/
+.cache/
+coverage/
+*.tsbuildinfo
+
+# Local server output
+*.log
+.vite-server.*.log
+.vite-server*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# Generated config artifacts
+vite.config.js
+vite.config.d.ts
+tailwind.config.js
+tailwind.config.d.ts
+
+# Editor and OS metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
